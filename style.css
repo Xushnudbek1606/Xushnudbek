@@ -1,0 +1,230 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+.first {
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.384), rgba(0, 0, 0, 0.404)), url(./345ad8fbbe0e18749ebc49facf41692a.jpg);
+    background-size: cover;
+
+}
+
+nav {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    position: fixed;
+    cursor: pointer;
+}
+
+.logo {
+    width: 190px;
+    cursor: pointer;
+}
+
+ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    text-transform: uppercase;
+}
+
+ul li a:hover {
+    color: yellowgreen;
+}
+
+@media(max-width: 393px) {
+    body {
+        background-color: transparent;
+    }
+
+    li {
+        display: none;
+    }
+
+    .logo {
+        width: 150px;
+    }
+
+}
+
+.content {
+    width: 100%;
+    position: absolute;
+    top: 40%;
+    text-align: center;
+}
+
+.content h1 {
+    color: white;
+    font-size: 30px;
+    margin: 30px;
+}
+
+.content p {
+    color: white;
+    margin: 30px;
+}
+
+.content button {
+    width: 200px;
+    padding: 15px 0px;
+    border-radius: 25px;
+    background-color: transparent;
+    color: white;
+}
+
+.content button:hover {
+    background-color: red;
+}
+
+.second {
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.384), rgba(0, 0, 0, 0.404)), url(./the-history-of-welfare-state.webp);
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.card {
+    width: 300px;
+    height: 400px;
+    border: 1.5px solid yellowgreen;
+    background: linear-gradient(rgba(0, 0, 0, 0.527), black), url(./image6.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.card-main {
+    width: 100%;
+    height: 75%;
+    border: 1.5px solid red;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 80px;
+
+}
+
+.card-main h1 {
+    color: aqua;
+    text-transform: uppercase;
+
+}
+
+.card-main p {
+    color: aqua;
+    text-align: center;
+    display: none;
+
+
+}
+
+.card:hover {
+    background: linear-gradient(rgba(0, 0, 0, 0.527), black), url(./gerodot.webp);
+    background-size: cover;
+    background-position: center;
+}
+
+.card:hover .card-main h1 {
+    display: none;
+}
+
+.card:hover .card-main p {
+    display: block;
+}
+
+.card1 {
+    width: 300px;
+    height: 400px;
+    border: 1.5px solid yellowgreen;
+    background: linear-gradient(rgba(0, 0, 0, 0.527), black), url(./7-o.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.card1:hover {
+    background: linear-gradient(rgba(0, 0, 0, 0.527), black), url(./i.webp);
+    background-size: cover;
+    background-position: center;
+}
+
+.card2 {
+    width: 300px;
+    height: 400px;
+    border: 1.5px solid yellowgreen;
+    background: linear-gradient(rgba(0, 0, 0, 0.527), black), url(./7j.jpg);
+    background-size: cover;
+    background-position: center;
+
+}
+
+.card2:hover {
+    background: linear-gradient(rgba(0, 0, 0, 0.527), black), url(./7..jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.card3 {
+    width: 300px;
+    height: 400px;
+    border: 1.5px solid yellowgreen;
+    background: linear-gradient(rgba(0, 0, 0, 0.527), black), url(./8.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.card3:hover {
+    background: linear-gradient(rgba(0, 0, 0, 0.527), black), url(./i.webp);
+    background-size: cover;
+    background-position: center;
+}
+
+.card-footer {
+    width: 100%;
+    height: 25%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card-footer button {
+    margin: 10px;
+    width: 200px;
+    padding: 10px 0px;
+    border-radius: 25px;
+    background-color: transparent;
+    color: white;
+}
+
+.card-footer button:hover {
+    background-color: aquamarine;
+    border-top-left-radius: 5px;
+    border: 1px solid antiquewhite;
+}
+
+.third {
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.384), rgba(0, 0, 0, 0.404)), url(./images.jpg);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
